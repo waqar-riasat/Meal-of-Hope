@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989408814988",
+    "project_id": "mealofhope-89e86",
+    "storage_bucket": "mealofhope-89e86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989408814988:android:67e50dec6f1b49263e98a9",
+        "android_client_info": {
+          "package_name": "com.example.mealofhope"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnrlyNDeSnDHm6rMhnL2FOrqIO5wJFico"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
